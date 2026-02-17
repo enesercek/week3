@@ -1,0 +1,50 @@
+a=6
+b='yakup'
+
+
+A=['bedrettin','yunus','enes','bilal','yıldız','muhyettin']
+def enes(arr):
+   try:
+      sayac=0
+      while True:
+      
+         x=arr[sayac]
+         sayac += 1
+   
+   except:
+      print(sayac)
+
+
+
+/////////////////////////////////
+
+
+
+from main import enes
+
+x=['bedrettin','yunus','enes','bilal','yıldız','muhyettin']
+enes(x)
+
+//////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////
+
+
+
+def trade(rsi):
+    if rsi<20:
+        print("saış yapıldı-------------")
+    elif rsi>80:
+        print("--------------alım yapıldı")
+    else:
+        print("===pozisyonunu koru====")
+
+///////////////////////////////////////////////////////
+
+from yunus import trade
+import random
+
+
+while True:
+    rsi_ = random.randint(1, 100)
+    print(rsi_)
+    trade(rsi_)
